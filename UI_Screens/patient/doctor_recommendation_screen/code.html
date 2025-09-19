@@ -1,0 +1,177 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col bg-[#f8fbfc] justify-between group/design-root overflow-x-hidden"
+      style='font-family: Inter, "Noto Sans", sans-serif;'
+    >
+      <div>
+        <div class="flex items-center bg-[#f8fbfc] p-4 pb-2 justify-between">
+          <div class="text-[#0d181b] flex size-12 shrink-0 items-center" data-icon="ArrowLeft" data-size="24px" data-weight="regular">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+            </svg>
+          </div>
+          <h2 class="text-[#0d181b] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Find a doctor</h2>
+        </div>
+        <div class="px-4 py-3">
+          <label class="flex flex-col min-w-40 h-12 w-full">
+            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+              <div
+                class="text-[#4c869a] flex border-none bg-[#e7f0f3] items-center justify-center pl-4 rounded-l-lg border-r-0"
+                data-icon="MagnifyingGlass"
+                data-size="24px"
+                data-weight="regular"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                  <path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+                </svg>
+              </div>
+              <input
+                placeholder="Search for a doctor"
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d181b] focus:outline-0 focus:ring-0 border-none bg-[#e7f0f3] focus:border-none h-full placeholder:text-[#4c869a] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                value=""
+              />
+            </div>
+          </label>
+        </div>
+        <div class="flex gap-3 p-3 overflow-x-hidden">
+          <button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#e7f0f3] pl-4 pr-2">
+            <p class="text-[#0d181b] text-sm font-medium leading-normal">Location</p>
+            <div class="text-[#0d181b]" data-icon="CaretDown" data-size="20px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+              </svg>
+            </div>
+          </button>
+          <button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#e7f0f3] pl-4 pr-2">
+            <p class="text-[#0d181b] text-sm font-medium leading-normal">Teleconsult</p>
+            <div class="text-[#0d181b]" data-icon="CaretDown" data-size="20px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+              </svg>
+            </div>
+          </button>
+          <button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#e7f0f3] pl-4 pr-2">
+            <p class="text-[#0d181b] text-sm font-medium leading-normal">Cost</p>
+            <div class="text-[#0d181b]" data-icon="CaretDown" data-size="20px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+              </svg>
+            </div>
+          </button>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-fit"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhIEPBpjTVFmq4D6hpWUbIwkisAxAVs6qOzIL7ChCdBLUwv9zgD4qztSC_WN3tA7pKcwjCPEcEm_ijj5BQzENgjxvsz95sJGtx_BWjFIb783CTNhalJL_r4epODiKt6kGusE2ykIK_ukbci4mI30RK4hKaz3O4wygcCMSHwDGDVazNPK4QemPsRvLGmjiCBwbpUL73XqmYqnwyMS5-frj50j69QrrM-EF1By8mspAUVbymDF_T2BcRFDmHUjZr40zoQcX30m41xkkM");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Dr. Ethan Carter</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">Cardiology</p>
+            </div>
+          </div>
+          <div class="shrink-0"><p class="text-[#0d181b] text-base font-normal leading-normal">4.8 • Available</p></div>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-fit"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBXYNYTiHX0qaTNAZFpKPeSdp2YZV12UJSyyZ6nDtdaFMT6ee2bNku-hbnSvlGmA1Sx34hjY2pSaa-Lqh-wxjqFmHii9W_Q6KaQpN6qAwJ6YkRi0XTT3ATvvSHvmlvIPCSATiFXZmeGW-1VWiBemwVaqefUUyAWzo_OHlCn_OQUwt1JxU4Sba33ZTGZn3BwHWmeuv5Cv_VycJRJ9phmjwPJbrvOBrKhl098EOvZVFAwaTW05Mdva3qXI371bLFEF3cc_RVbZkP84aHR");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Dr. Olivia Bennett</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">Dermatology</p>
+            </div>
+          </div>
+          <div class="shrink-0"><p class="text-[#0d181b] text-base font-normal leading-normal">4.7 • Available</p></div>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-fit"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhs0yAk34YL3IuDJj-U8rLK4U5Xh3TCFZtM3h2arRFTMOGtvkQtvoJblRyhKcJvKlw_453nBYXvfOzSp7vXDdPXPL1xBmEpzgsq8N_-5d4Yc6yXxD_ei8DrG3QPfniRXwrgB_JiikoRm-OSi4xQQRRbfADp-MIEoE9BKUAbx7l305FfEwA-04y06F01iL5xGdBr0amcVRbBGF8zVoQmShArSmwwcHPWRCYr1mUAgahcCstVkPqY7cUpz8bl6wIXDNcaeoYCE_EpfDb");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Dr. Noah Thompson</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">Pediatrics</p>
+            </div>
+          </div>
+          <div class="shrink-0"><p class="text-[#0d181b] text-base font-normal leading-normal">4.6 • Available</p></div>
+        </div>
+        <div class="flex items-center gap-4 bg-[#f8fbfc] px-4 min-h-[72px] py-2 justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-fit"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJYaDfFYxZEH0EtARr8sAcPTEK8F3dwlKZRbsxHo9v7cPe1q8xEkfGW_uL5FS_cDMQpLLB-JSb7YtSJMOgP717hEXaGehquc1XKLhZgsCpGgRmPJ6KvoQUyIFslhaEbACPzKkOcN3tZhVtMaJGU1660GoT4RiF-a8bGkKPaV4OqvDWl0e-Ro65oBK7qLFVM5q4Art3XZS9HWrN3KtIgJy8lwGfWH4qC0hkW9YiwQDqynKVj-Bx1DsH8aqTxd7dkYcyMc6z1z4gzKTJ");'
+            ></div>
+            <div class="flex flex-col justify-center">
+              <p class="text-[#0d181b] text-base font-medium leading-normal line-clamp-1">Dr. Ava Harper</p>
+              <p class="text-[#4c869a] text-sm font-normal leading-normal line-clamp-2">Neurology</p>
+            </div>
+          </div>
+          <div class="shrink-0"><p class="text-[#0d181b] text-base font-normal leading-normal">4.5 • Available</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="flex gap-2 border-t border-[#e7f0f3] bg-[#f8fbfc] px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="House" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#0d181b]" href="#">
+            <div class="text-[#0d181b] flex h-8 items-center justify-center" data-icon="ChatCircleDots" data-size="24px" data-weight="fill">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24ZM84,140a12,12,0,1,1,12-12A12,12,0,0,1,84,140Zm44,0a12,12,0,1,1,12-12A12,12,0,0,1,128,140Zm44,0a12,12,0,1,1,12-12A12,12,0,0,1,172,140Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#0d181b] text-xs font-medium leading-normal tracking-[0.015em]">Consultations</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="Pill" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M216.42,39.6a53.26,53.26,0,0,0-75.32,0L39.6,141.09a53.26,53.26,0,0,0,75.32,75.31h0L216.43,114.91A53.31,53.31,0,0,0,216.42,39.6ZM103.61,205.09h0a37.26,37.26,0,0,1-52.7-52.69L96,107.31,148.7,160ZM205.11,103.6,160,148.69,107.32,96l45.1-45.09a37.26,37.26,0,0,1,52.69,52.69ZM189.68,82.34a8,8,0,0,1,0,11.32l-24,24a8,8,0,1,1-11.31-11.32l24-24A8,8,0,0,1,189.68,82.34Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Pharmacy</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#4c869a]" href="#">
+            <div class="text-[#4c869a] flex h-8 items-center justify-center" data-icon="User" data-size="24px" data-weight="regular">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                <path
+                  d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"
+                ></path>
+              </svg>
+            </div>
+            <p class="text-[#4c869a] text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+          </a>
+        </div>
+        <div class="h-5 bg-[#f8fbfc]"></div>
+      </div>
+    </div>
+  </body>
+</html>
